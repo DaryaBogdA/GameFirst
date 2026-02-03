@@ -120,6 +120,7 @@ function createShapes() {
 }
 
 function createZones() {
+  textAlign(CENTER, CENTER);
   zones = [];
   
   if (level === 1) {
@@ -157,6 +158,7 @@ function createZones() {
         });
       }
     }
+  textAlign(LEFT, TOP);
   }
   else if (level === 5) {
     let yPos = 70;
@@ -175,6 +177,7 @@ function createZones() {
 }
 
 function draw() {
+  textAlign(LEFT, TOP);
   background(240, 248, 255);
   
   drawConveyor();
@@ -242,6 +245,7 @@ function windowResized() {
 }
 
 function drawMenu() {
+  textAlign(CENTER, TOP);
   fill(40, 40, 80);
   textSize(48);
   text('Конвейер Сортировки', width/2, height/4);
@@ -278,10 +282,10 @@ function drawGame() {
   
   fill(255);
   textSize(22);
-  text('Уровень ' + level + ': ' + levelDescription.split('\n')[0], width/2, 30);
+  text('Уровень ' + level + ': ' + levelDescription.split('\n')[0], width/2, 15);
   if (levelDescription.includes('\n')) {
     textSize(16);
-    text(levelDescription.split('\n')[1], width/2, 55);
+    text(levelDescription.split('\n')[1], width/2, 40);
   }
   
   textSize(18);
@@ -415,6 +419,7 @@ function handleConveyorMovement() {
 }
 
 function drawGameOver() {
+  textAlign(CENTER, TOP);
   fill(255, 240, 200);
   noStroke();
   rect(0, 0, width, height);
